@@ -2705,4 +2705,14 @@ function renderCareers(){const el=$('#careerList');if(!el)return;$('#careerChips
 document.addEventListener('click',e=>{const c=e.target.closest('[data-cf]');if(c){CF=c.dataset.cf;renderCareers();return}const f=e.target.closest('[data-fq]');if(f){$('#fq').value=f.dataset.fq;FT=0;renderFTiers();$('#fcat').value='';location.hash='formulas';renderF()}});
 renderCareers();
 })();
-</script></body></html>
+</script><script>
+window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};
+(function(){var last='';function pv(p){if(p===last)return;last=p;try{window.va('pageview',{route:p,path:p})}catch(e){}}
+function cur(){var v=document.querySelector('.view.on');var id=v?v.id.replace('v-',''):'home';if(id=='practice'){var g=document.querySelector('[data-g].on');var box=document.getElementById('game');if(g&&box&&box.innerHTML.trim())return '/games/'+g.getAttribute('data-g')}return '/'+id}
+var t;function tick(){clearTimeout(t);t=setTimeout(function(){pv(cur())},150)}
+try{new MutationObserver(function(rs){for(var i=0;i<rs.length;i++){var el=rs[i].target;if(el.classList&&(el.classList.contains('view')||el.hasAttribute('data-g'))){tick();return}}}).observe(document.body,{subtree:true,attributes:true,attributeFilter:['class']});var box=document.getElementById('game');if(box)new MutationObserver(tick).observe(box,{childList:true})}catch(e){}
+window.addEventListener('hashchange',tick);tick();
+})();
+</script>
+<script defer src="/_vercel/insights/script.js" data-disable-auto-track="1"></script>
+</body></html>
